@@ -9,6 +9,10 @@
 ### 팀플 규칙 
 * 스프린트 끝날 때만다 회고하기
 
+### 참고 자료
+- singleton : [link1](http://www.galloway.me.uk/tutorials/singleton-classes/), [link2](http://code.tutsplus.com/articles/design-patterns-singletons--cms-23886)
+
+
 
 
 
