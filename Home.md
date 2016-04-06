@@ -1,7 +1,7 @@
 ### MoodMon Project
 
 * [프로토타입](./3.21 디자인&프로토타입)
-* [디자인 스펙](./디자인)
+* [디자인 스펙](./3.21 디자인&프로토타입)
 * [[코딩 규칙]]
 * [피쳐 리스트 및 스프린트 스케줄](https://docs.google.com/spreadsheets/d/1xn9p35A7NzmsPxJFS0L7FCAkn_NrWaFnnmuinVvSGCg/edit#gid=1228167387)
 * [기획서 및 아이디어 회의](https://docs.google.com/document/d/1r3Jk6DuB8zx6qJYaUty_2an0RpcYcE0NAHYwv-pauOk/edit)
