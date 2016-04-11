@@ -1,4 +1,4 @@
-### MoodMon Project
+### MoodMon Project 스펙 문서
 
 * [[와이어프레임]]
 * [프로토타입](./3.21 디자인&프로토타입)
@@ -7,16 +7,18 @@
 * [피쳐 리스트 및 스프린트 스케줄](https://docs.google.com/spreadsheets/d/1xn9p35A7NzmsPxJFS0L7FCAkn_NrWaFnnmuinVvSGCg/edit#gid=1228167387)
 * [기획서 및 아이디어 회의](https://docs.google.com/document/d/1r3Jk6DuB8zx6qJYaUty_2an0RpcYcE0NAHYwv-pauOk/edit)
 
-### 팀플 규칙 
-* 스프린트 끝날 때마다 회고하기
+### 팀 규칙 
+* 스프린트 끝날 때마다 회고하기  
+* 월요일에 branch merge하고 수요일에 데모  
 
+### 회의록
 스프린트 회고 |
 --- |
 [[스프린트1 회고 | 4.6 스프린트1 회고]]|
 [[스프린트2 회의 | 4.11 스프린트2 회의]]|
 
 
-### 참고 자료
+### 스터디 자료
 - singleton : [link1](http://www.galloway.me.uk/tutorials/singleton-classes/), [link2](http://code.tutsplus.com/articles/design-patterns-singletons--cms-23886)
 
 
