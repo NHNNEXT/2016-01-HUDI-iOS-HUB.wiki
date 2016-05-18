@@ -21,7 +21,7 @@
 |5.2 | [팀원 업데이트 미팅](./5.2 팀원 업데이트 미팅)|
 |5.4 |[스프린트 3 회고 및 스프린트 4 회의](./5.4 회의)| 
 |5.9 |스프린트 4.1회고, 스프린트 4.2회의, [프로토타입 추가](./5.9회의)|
-
+|5.18 |[스프린트 4.2회고, 스프린트 5.1회의](./5.18회의)|
 
 ### 스터디 자료
 - singleton : [link1](http://www.galloway.me.uk/tutorials/singleton-classes/), [link2](http://code.tutsplus.com/articles/design-patterns-singletons--cms-23886)
