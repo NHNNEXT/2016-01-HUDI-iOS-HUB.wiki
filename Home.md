@@ -23,7 +23,8 @@
 |5.9 |스프린트 4.1회고, 스프린트 4.2회의, [프로토타입 추가](./5.9 회의)|
 |5.18 |[스프린트 4.2회고, 스프린트 5.1회의](./5.18 회의)|
 |5.30 |(쓰고 싶은 사람만~)[스프린트 5회고](./5.30회고), [최종발표에서 나온 아이디어 정리](./userSuggestion)|
-|6.16 |[[Moodmon season2 회의]] 
+|6.16 |[[Moodmon season2 회의]] |
+|6.20 |[[시즌 2 팀 초석 회의]]
 
 ### 스터디 자료
 - singleton : [link1](http://www.galloway.me.uk/tutorials/singleton-classes/), [link2](http://code.tutsplus.com/articles/design-patterns-singletons--cms-23886)
